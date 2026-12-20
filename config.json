@@ -1,0 +1,18 @@
+{
+  "username": "yusufalsultani",
+  "name": "mohammed yusuf",
+  "tagline": "AI  ·  DATA  ·  SECURITY",
+  "roles": ["ai engineer", "data analyst", "cyber forensics"],
+  "headline": ["Building AI", "that reaches everyone."],
+  "subline": "→ agents, automation & data for real problems",
+  "now": { "title": "Cyber Forensics Intern", "sub": "Digital evidence · investigations" },
+  "learning": { "title": "Agents · RAG · Voice AI", "sub": "Shipping something every week" },
+  "links": {
+    "GitHub": "https://github.com/yusufalsultani",
+    "LinkedIn": "https://www.linkedin.com/in/YOUR-LINKEDIN",
+    "Email": "mailto:YOUR-EMAIL@example.com"
+  },
+  "stack_always": ["Python", "SQL", "PL/SQL", "Oracle", "n8n"],
+  "max_projects": 6,
+  "exclude_repos": []
+}
