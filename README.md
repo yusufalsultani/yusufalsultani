@@ -23,7 +23,7 @@
 <br/>
 
 <a href="https://github.com/yusufalsultani"><img src="assets/btn-github.svg?v=a455cde1" alt="GitHub" height="44"/></a>
-<a href="https://www.linkedin.com/in/YOUR-LINKEDIN"><img src="assets/btn-linkedin.svg?v=871b9abf" alt="LinkedIn" height="44"/></a>
+<a href="https://www.linkedin.com/in/mohammed-yusuf-083b03437"><img src="assets/btn-linkedin.svg?v=871b9abf" alt="LinkedIn" height="44"/></a>
 <a href="mailto:YOUR-EMAIL@example.com"><img src="assets/btn-email.svg?v=170d1a2e" alt="Email" height="44"/></a>
 
 </div>
