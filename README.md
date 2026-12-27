@@ -17,7 +17,7 @@
 
 <p>
 <a href="https://github.com/yusufalsultani/voice_test"><img src="assets/card-3.svg?v=d2f85225" alt="voice_test" width="49%"/></a>
-<a href="https://github.com/yusufalsultani/medtriage-ai-agent"><img src="assets/card-4.svg?v=f41f3e5c" alt="medtriage-ai-agent" width="49%"/></a>
+<a href="https://github.com/yusufalsultani/medtriage-ai-agent"><img src="assets/card-4.svg?v=3ecf6eb6" alt="medtriage-ai-agent" width="49%"/></a>
 </p>
 
 <p>
