@@ -2,7 +2,7 @@
 
 <img src="assets/banner.svg?v=38137b6f" alt="mohammed yusuf" width="100%"/>
 
-<p><img src="assets/about.svg?v=7ba38470" alt="about" width="58%"/> <img src="assets/side.svg?v=3905262e" alt="now" width="35%"/></p>
+<p><img src="assets/about.svg?v=7ba38470" alt="about" width="58%"/> <img src="assets/side.svg?v=c32790ee" alt="now" width="35%"/></p>
 
 <img src="assets/stats.svg?v=e6bc3064" alt="stats" width="100%"/>
 
@@ -11,8 +11,8 @@
 <img src="assets/h-projects.svg?v=ffacf1f2" alt="projects" width="100%"/>
 
 <p>
-<a href="https://github.com/yusufalsultani/house-prices-prediction-ml"><img src="assets/card-1.svg?v=e3bb6446" alt="house-prices-prediction-ml" width="49%"/></a>
-<a href="https://github.com/yusufalsultani/job-copilot"><img src="assets/card-2.svg?v=2a342286" alt="job-copilot" width="49%"/></a>
+<a href="https://github.com/yusufalsultani/house-prices-prediction-ml"><img src="assets/card-1.svg?v=382d82ea" alt="house-prices-prediction-ml" width="49%"/></a>
+<a href="https://github.com/yusufalsultani/job-copilot"><img src="assets/card-2.svg?v=a3ec5c23" alt="job-copilot" width="49%"/></a>
 </p>
 
 <p>
