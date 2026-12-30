@@ -12,11 +12,11 @@
 
 <p>
 <a href="https://github.com/yusufalsultani/weather-automation"><img src="assets/card-1.svg?v=c8c36ff2" alt="weather-automation" width="49%"/></a>
-<a href="https://github.com/yusufalsultani/house-prices-prediction-ml"><img src="assets/card-2.svg?v=beb23cf6" alt="house-prices-prediction-ml" width="49%"/></a>
+<a href="https://github.com/yusufalsultani/house-prices-prediction-ml"><img src="assets/card-2.svg?v=ee311d27" alt="house-prices-prediction-ml" width="49%"/></a>
 </p>
 
 <p>
-<a href="https://github.com/yusufalsultani/job-copilot"><img src="assets/card-3.svg?v=166b2dd3" alt="job-copilot" width="49%"/></a>
+<a href="https://github.com/yusufalsultani/job-copilot"><img src="assets/card-3.svg?v=f7d9cde3" alt="job-copilot" width="49%"/></a>
 <a href="https://github.com/yusufalsultani/voice_test"><img src="assets/card-4.svg?v=f4c6558e" alt="voice_test" width="49%"/></a>
 </p>
 
