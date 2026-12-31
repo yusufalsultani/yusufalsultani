@@ -12,12 +12,12 @@
 
 <p>
 <a href="https://github.com/yusufalsultani/weather-automation"><img src="assets/card-1.svg?v=5068b706" alt="weather-automation" width="49%"/></a>
-<a href="https://github.com/yusufalsultani/flowboard"><img src="assets/card-2.svg?v=9ba9e9bb" alt="flowboard" width="49%"/></a>
+<a href="https://github.com/yusufalsultani/flowboard"><img src="assets/card-2.svg?v=411b4ff7" alt="flowboard" width="49%"/></a>
 </p>
 
 <p>
-<a href="https://github.com/yusufalsultani/house-prices-prediction-ml"><img src="assets/card-3.svg?v=caebbd00" alt="house-prices-prediction-ml" width="49%"/></a>
-<a href="https://github.com/yusufalsultani/job-copilot"><img src="assets/card-4.svg?v=1fd1d12e" alt="job-copilot" width="49%"/></a>
+<a href="https://github.com/yusufalsultani/house-prices-prediction-ml"><img src="assets/card-3.svg?v=0a5455ab" alt="house-prices-prediction-ml" width="49%"/></a>
+<a href="https://github.com/yusufalsultani/job-copilot"><img src="assets/card-4.svg?v=8f87e452" alt="job-copilot" width="49%"/></a>
 </p>
 
 <p>
