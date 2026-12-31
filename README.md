@@ -2,7 +2,7 @@
 
 <img src="assets/banner.svg?v=38137b6f" alt="mohammed yusuf" width="100%"/>
 
-<p><img src="assets/about.svg?v=7ba38470" alt="about" width="58%"/> <img src="assets/side.svg?v=f3adc541" alt="now" width="35%"/></p>
+<p><img src="assets/about.svg?v=7ba38470" alt="about" width="58%"/> <img src="assets/side.svg?v=2bfb3767" alt="now" width="35%"/></p>
 
 <img src="assets/stats.svg?v=0776bee9" alt="stats" width="100%"/>
 
@@ -11,17 +11,17 @@
 <img src="assets/h-projects.svg?v=ffacf1f2" alt="projects" width="100%"/>
 
 <p>
-<a href="https://github.com/yusufalsultani/weather-automation"><img src="assets/card-1.svg?v=5068b706" alt="weather-automation" width="49%"/></a>
-<a href="https://github.com/yusufalsultani/flowboard"><img src="assets/card-2.svg?v=411b4ff7" alt="flowboard" width="49%"/></a>
+<a href="https://github.com/yusufalsultani/job-copilot"><img src="assets/card-1.svg?v=b5846d55" alt="job-copilot" width="49%"/></a>
+<a href="https://github.com/yusufalsultani/weather-automation"><img src="assets/card-2.svg?v=5068b706" alt="weather-automation" width="49%"/></a>
 </p>
 
 <p>
-<a href="https://github.com/yusufalsultani/house-prices-prediction-ml"><img src="assets/card-3.svg?v=0a5455ab" alt="house-prices-prediction-ml" width="49%"/></a>
-<a href="https://github.com/yusufalsultani/job-copilot"><img src="assets/card-4.svg?v=8f87e452" alt="job-copilot" width="49%"/></a>
+<a href="https://github.com/yusufalsultani/flowboard"><img src="assets/card-3.svg?v=411b4ff7" alt="flowboard" width="49%"/></a>
+<a href="https://github.com/yusufalsultani/house-prices-prediction-ml"><img src="assets/card-4.svg?v=0a5455ab" alt="house-prices-prediction-ml" width="49%"/></a>
 </p>
 
 <p>
-<a href="https://github.com/yusufalsultani/voice_test"><img src="assets/card-5.svg?v=50663262" alt="voice_test" width="49%"/></a>
+<a href="https://github.com/yusufalsultani/voice_test"><img src="assets/card-5.svg?v=9cf0ce2e" alt="voice_test" width="49%"/></a>
 <a href="https://github.com/yusufalsultani/medtriage-ai-agent"><img src="assets/card-6.svg?v=3b388405" alt="medtriage-ai-agent" width="49%"/></a>
 </p>
 
