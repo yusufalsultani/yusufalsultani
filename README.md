@@ -12,7 +12,7 @@
 
 <p>
 <a href="https://github.com/yusufalsultani/job-copilot"><img src="assets/card-1.svg?v=b5846d55" alt="job-copilot" width="49%"/></a>
-<a href="https://github.com/yusufalsultani/weather-automation"><img src="assets/card-2.svg?v=5068b706" alt="weather-automation" width="49%"/></a>
+<a href="https://github.com/yusufalsultani/weather-automation"><img src="assets/card-2.svg?v=f1e104ac" alt="weather-automation" width="49%"/></a>
 </p>
 
 <p>
@@ -22,7 +22,7 @@
 
 <p>
 <a href="https://github.com/yusufalsultani/voice_test"><img src="assets/card-5.svg?v=9cf0ce2e" alt="voice_test" width="49%"/></a>
-<a href="https://github.com/yusufalsultani/medtriage-ai-agent"><img src="assets/card-6.svg?v=3b388405" alt="medtriage-ai-agent" width="49%"/></a>
+<a href="https://github.com/yusufalsultani/medtriage-ai-agent"><img src="assets/card-6.svg?v=ccca3979" alt="medtriage-ai-agent" width="49%"/></a>
 </p>
 
 <br/>
