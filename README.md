@@ -16,8 +16,8 @@
 </p>
 
 <p>
-<a href="https://github.com/yusufalsultani/flowboard"><img src="assets/card-3.svg?v=411b4ff7" alt="flowboard" width="49%"/></a>
-<a href="https://github.com/yusufalsultani/house-prices-prediction-ml"><img src="assets/card-4.svg?v=0a5455ab" alt="house-prices-prediction-ml" width="49%"/></a>
+<a href="https://github.com/yusufalsultani/flowboard"><img src="assets/card-3.svg?v=a18f1237" alt="flowboard" width="49%"/></a>
+<a href="https://github.com/yusufalsultani/house-prices-prediction-ml"><img src="assets/card-4.svg?v=3004d2d7" alt="house-prices-prediction-ml" width="49%"/></a>
 </p>
 
 <p>
